@@ -3,12 +3,17 @@
 This page will discuss an original concept of how to design Tableau report contents in a very simple yet efficient manner which would make future maintenance of the contents exceptionally easy. 
 The concept originates from the simple naming guidelines that coders follow while coding in any language. He/She prefixes the variables used inside the code to identify the data types very easily. We inherit the same idea in a reporting framework and expand on the same.
  We first introduce a robust naming convention for creating Tableau calculations. Once we have created every calculation by this standard,we go on to introduce a Tableau folder structure which would logically group the data source fields as well as calculations built on top of them. 
+Finally, we present an API solution which will perform most of the design transition automatically with no impact on the visualizations. The automation piece gives this proposal much traction since making these design tweaks manually requires significant manual efforts which would have proved a let down.
+
+Let us get started with the underlying naming standard 
 
 * Details of The Naming Convention
 
-The two major field identifiers within tableau are the "Dimension" and "Measure". The proposed variable structure is as follows:
+The two major field identifiers within tableau are the "Dimension" and "Measure". The proposed variable structure is applied to both the dimension and Measure pane. The concept is similar for both dimension and measure variables.Details follow:
 
 *** Dimension Pane
+Each element in a dimension pane can be classified by any one of the following.
+
  1. Source Dimensions: The original database columns that the report connects to. The fields should be kept at its original form and no renaming of the database fields should ideally occur.
 
  2. Internal Calculations: Any non numeric calculation variables that are not used in any tableau worksheets directly. Instead they are referred by other calculations. Hence the name Internal. While creating an internal calculation, one must use the prefix 'Calc_' in the name of the variable. Also, if the calculation happens to use any of the 'level of Detail' keywords, such as 'Include' or 'Fixed', One would need to use the prefix 'Calc_LOD_' and 'Calc_LODF_' respectively. The letter 'F' in 'Calc_LODF_'  identifies those variable which use the keyword 'Fixed' in the formula specifically. The merits of such detailed naming standards will be discussed in the subsequent sections.
@@ -18,5 +23,14 @@ The two major field identifiers within tableau are the "Dimension" and "Measure"
 
 Once we have created the dimension calculations abiding to the above standards, we could now group them logically within tableau within three major folders. The attached screen shot illustrates how to achieve it.
 
+![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%201.PNG)
 
+*** Measure Pane
 
+Using the same guidelines, we design the numeric calculations in the report. Each element in the measure pane can be categorized in the same fashion as cited above. 
+
+          1. Source measures : The original database numeric fields
+          2. Internal calculations : The naming convention of applying prefixes being identical as that for dimensions.
+          3. Visualization facing calculations : The naming convention remains identical as measures variables. Whenever LOD calculations are required to be used in a visual directly, we create an internal calculation first and then wrap it up with a second variable ( visualization facing) that refers to the internal calculation. This second variable will be used in the visuals instead. 
+
+Thereafter, we apply the same folder structure to the measure pane as well.

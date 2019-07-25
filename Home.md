@@ -39,8 +39,7 @@ Thereafter, we apply the same folder structure to the measure pane as well.
 This approach makes the design process extremely robust and streamlined. Reports that prove to be extremely heavy with complex and chain of calculations will benefit largely from the approach. The merit of keeping the special LOD calculations under one folder is that a developer can always keep track of how many LOD calculations does the report have even if they scale very quickly. Furthermore, Since context filters ( or the lack of them) impacts LOD calculations ( and does not impact the ones with 'Fixed' keyword) , a developer can quickly browse through the entire set of special calculations prior to making any additions or modifications to the filters of a report.
 This design structure is very easy to introduce and extremely effective for complex reports with series of calculations in the reports. 
 
-# Automation of the Design transition to the new Structure
-
+# Automation of the Design Transition
 The design structure so proposed here has definite merit. But was it to be implemented manually to existing reports manually, the effort needed to do so would have been a bottleneck. It requires tedious effort to go inside the reports change the variable names one by one and thereafter folder them appropriately. the initial pain would have outweighed the gain.
 Thankfully, there is a way to avoid the bottleneck. I have designed a python API ( shared here ) that would do most of these heavy lifting by itself. When I say Heavy lifting , it means that for each data connection in the report , the API
     

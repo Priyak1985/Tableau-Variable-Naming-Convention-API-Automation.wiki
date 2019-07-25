@@ -55,3 +55,5 @@ The API works on any tableau version. Most of the reports I have tested have tra
 
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%203.PNG)
 
+https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%204.PNG
+

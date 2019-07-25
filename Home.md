@@ -1,4 +1,4 @@
-* Introduction 
+#  Introduction 
 
 This page will discuss an original concept of how to design Tableau report contents in a very simple yet efficient manner which would make future maintenance of the contents exceptionally easy. 
 The concept originates from the simple naming guidelines that coders follow while coding in any language. He/She prefixes the variables used inside the code to identify the data types very easily. We inherit the same idea in a reporting framework and expand on the same.
@@ -7,11 +7,11 @@ Finally, we present an API solution which will perform most of the design transi
 
 Let us get started with the underlying naming standard 
 
-* Details of The Naming Convention
+#  Details of The Naming Convention
 
 The two major field identifiers within tableau are the "Dimension" and "Measure". The proposed variable structure is applied to both the dimension and Measure pane. The concept is similar for both dimension and measure variables.Details follow:
 
-*** Dimension Pane
+###  Dimension Pane
 Each element in a dimension pane can be classified by any one of the following.
 
  1. Source Dimensions: The original database columns that the report connects to. The fields should be kept at its original form and no renaming of the database fields should ideally occur.
@@ -25,12 +25,12 @@ Once we have created the dimension calculations abiding to the above standards, 
 
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%201.PNG)
 
-*** Measure Pane
+###  Measure Pane
 
 Using the same guidelines, we design the numeric calculations in the report. Each element in the measure pane can be categorized in the same fashion as cited above. 
 
-          1. Source measures : The original database numeric fields
-          2. Internal calculations : The naming convention of applying prefixes being identical as that for dimensions.
-          3. Visualization facing calculations : The naming convention remains identical as measures variables. Whenever LOD calculations are required to be used in a visual directly, we create an internal calculation first and then wrap it up with a second variable ( visualization facing) that refers to the internal calculation. This second variable will be used in the visuals instead. 
+  1. Source measures : The original database numeric fields
+  2. Internal calculations : The naming convention of applying prefixes being identical as that for dimensions.
+  3. Visualization facing calculations : The naming convention remains identical as measures variables. Whenever LOD calculations are required to be used in a visual directly, we create an internal calculation first and then wrap it up with a second variable ( visualization facing) that refers to the internal calculation. This second variable will be used in the visuals instead. 
 
 Thereafter, we apply the same folder structure to the measure pane as well.

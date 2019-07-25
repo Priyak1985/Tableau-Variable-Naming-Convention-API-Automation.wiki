@@ -50,9 +50,15 @@ Thankfully, there is a way to avoid the bottleneck. I have designed a python API
 
 # Instructions to Use the API
 
-The API will scan the tableau files (.twb) placed in the same folder as that of the API and create a sub-folder with the new transformed reports. The original reports will remain untouched. 
+The API will scan the tableau files (.twb) placed in the same folder as that of the API and create a sub-folder with the new transformed reports. The original reports will remain untouched. The API is called the  'Best_Practice_Implementation_Tool'.its a standalone executable with no external dependency.
+
 The API works on any tableau version. Most of the reports I have tested have transformed successfully with no impact on the charts. However, some of the file copies may appear corrupt as a result of trying to introduce the final piece -the Tableau folders. Which is why the step of introducing the folders in the tableau report has been kept optional in the API ( The User will need to type yes or no to decide whether to apply folder structure) . Once the API performs the heavy lifting of renaming the tableau fields appropriately, the foldering can always be done manually by a single click.
 
+
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%203.PNG)
+
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%204.PNG)
 
+I am also aware of the fact that owing to certain use cases, rolling back the data base column renames is not required. I have thus shared my code herewith. those who intend to use the tool only for the purpose of restructuring the tableau calculations could very well comment out the section of the code in which the database columns renames are restored.
+
+I hope the tool and the concept shared herewith is received well and eases out a sizable amount of maintenance overhead for tableau repositories.

@@ -56,8 +56,9 @@ The API works on any tableau version. Most of the reports I have tested have tra
 
 
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%203.PNG)
-![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%205.PNG)
+
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%204.PNG)
+
 
 I am also aware of the fact that owing to certain use cases, rolling back the data base column renames is not required. I have thus shared my code herewith. those who intend to use the tool only for the purpose of restructuring the tableau calculations could very well comment out the section of the code in which the database columns renames are restored.
 

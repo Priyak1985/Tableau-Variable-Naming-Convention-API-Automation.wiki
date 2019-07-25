@@ -28,5 +28,7 @@ Using the same guidelines, we design the numeric calculations in the report. Eac
   1. Source measures : The original database numeric fields
   2. Internal calculations : The naming convention of applying prefixes being identical as that for dimensions.
   3. Visualization facing calculations : The naming convention remains identical as measures variables. Whenever LOD calculations are required to be used in a visual directly, we create an internal calculation first and then wrap it up with a second variable ( visualization facing) that refers to the internal calculation. This second variable will be used in the visuals instead. 
-
 Thereafter, we apply the same folder structure to the measure pane as well.
+
+
+![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%202.PNG)

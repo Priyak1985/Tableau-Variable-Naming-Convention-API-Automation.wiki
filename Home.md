@@ -53,7 +53,10 @@ The API is written completely in Python. Please download the API form this  [GOO
 # Instructions to Use the API
 
 The API and the Tableau files identified for the transformation need to reside under the same folder. Once you click on the API tool, the API will scan the tableau files (.twb) placed in the same folder and create a sub-folder with the new transformed reports. The original reports will remain untouched. The API is called the  'Best_Practice_Implementation_Tool'.
-Its a standalone executable with no external dependency.The API works on any tableau version. Most of the reports I have tested have transformed successfully with no impact on the charts. However, some of the file copies may appear corrupt as a result of trying to introduce the final piece -the Tableau folders. Which is why the step of introducing the folders in the tableau report has been kept optional in the API ( The User will need to type yes or no to decide whether to apply folder structure) . Once the API performs the heavy lifting of renaming the tableau fields appropriately, the foldering can always be done manually by a single click.
+Its a standalone executable with no external dependency.The API works on any tableau version. Most of the reports I have tested have transformed successfully with no impact on the charts. 
+
+However, some of the file copies may appear corrupt as a result of trying to introduce the final piece -the Tableau folders. Which is why the step of introducing the folders in the tableau report has been kept optional in the API ( The User will need to type yes or no to decide whether to apply folder structure) .
+ Once the API performs the heavy lifting of renaming the tableau fields appropriately, the foldering can always be done manually by a single click.
 
 
 ![](https://github.com/Priyak1985/Tableau-Best-Practice-Concept/blob/master/Screen%20shot%203.PNG)
